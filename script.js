@@ -1,4 +1,4 @@
-var API_URL = 'https://script.google.com/macros/s/AKfycbyFEMqHBz2_1McU-Fk_5z-k4ZHzFaMO1PlKosIsJq9GYlFgKTfp50kmZFXJlm74ZpeJ/exec';
+var API_URL = 'https://script.google.com/macros/s/AKfycbzi863NUoiVKxlYjNSOLANP6p2i1SAEH7kLZpbC_zTWws_3LnFjCRuvlAqiyUsSnchCmQ/exec';
 var KEYS = ['srNo', 'rollNo', 'name', 'tenth', 'twelfth', 'sem1', 'sem2'];
 var LABELS = ['Sr No', 'Roll No', 'Student Name', '10th', '12th', 'Sem 1', 'Sem 2'];
 var students = [];
